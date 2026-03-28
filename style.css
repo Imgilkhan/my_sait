@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #416A5D, #6D6C6B);
+  color: #fff;
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+}
+
+.main-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.home {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.home h1 {
+  font-size: 50px;
+  color: #D77F25;
+}
+
+.about {
+  padding: 50px;
+  background-color: #EBD5B3;
+  color: #333;
+}
+
+.about__info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.skills {
+  padding: 50px;
+}
+
+.skills-list {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.skill {
+  text-align: center;
+}
+
+button {
+  background-color: #D77F25;
+  border: none;
+  padding: 10px 15px;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #8F3C2B;
+}
+
+.project {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.feedback {
+  padding: 50px;
+}
+
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.feedback input, .feedback textarea {
+  padding: 10px;
+  border: 2px solid #8F3C2B;
+  border-radius: 10px;
+  background-color: #6D6C6B;
+  color: white;
+  font-size: 16px;
+}
+
+.feedback button {
+  width: 150px;
+  align-self: flex-start;
+}
